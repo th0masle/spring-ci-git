@@ -8,6 +8,7 @@ class CiApplicationTests {
 
 	@Test
 	void contextLoads() {
+		System.out.println(awd);
 	}
 
 }
